@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"Module.Deformable3DGS.cpp.obj",
+		"Deformable3DGS.cpp.obj",
+		"GuassianSplatBPLibrary.cpp.obj"
+	],
+	"ToolChainVersion": "14.44.35228"
+}
